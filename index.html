@@ -4,190 +4,239 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100;1,100&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
   </head>
   <body>
-    <header>
-      <h1>
-        Apa Itu Front-End Developer? Profesi yang Membangun Tampilan Website
-        Modern
-      </h1>
-      <p>
-        Kategori: <span><i>Web Development</i></span>
-      </p>
-      <p>Waktu Baca:<time datetime="PT7M"> 5–7 Menit</time></p>
-      <address>Ditulis oleh <a href="#">Ridwan Kurniawan</a></address>
-    </header>
-    <main>
-      <article>
-        <!-- Pendahuluan -->
-        <section>
-          <h2>Pendahuluan</h2>
-          <p>
-            Ketika membuka sebuah website, pengguna akan melihat berbagai elemen
-            seperti tombol, menu navigasi, formulir, gambar, dan animasi. Semua
-            elemen yang terlihat dan dapat berinteraksi langsung dengan pengguna
-            merupakan hasil kerja seorang Front-End Developer.
-          </p>
-          <p>
-            Seiring dengan berkembangnya teknologi digital, kebutuhan akan
-            Front-End Developer semakin meningkat. Hampir setiap perusahaan yang
-            memiliki website atau aplikasi web membutuhkan seseorang yang mampu
-            menciptakan tampilan yang menarik, responsif, dan mudah digunakan.
-          </p>
-        </section>
+    <div class="container">
+      <header><h1>bootcamp week 1</h1></header>
+      <nav>
+        <ul>
+          <li><a class="nav-home" href="#">Home</a></li>
 
-        <!-- Apa Itu Front-End Developer? -->
-        <section>
-          <h2>Apa Itu Front-End Developer?</h2>
-          <p>
-            Front-End Developer adalah seorang pengembang perangkat lunak yang
-            bertanggung jawab untuk membangun bagian antarmuka (user interface)
-            sebuah website atau aplikasi web yang berinteraksi langsung dengan
-            pengguna.
-          </p>
-          <p>
-            Tugas utama Front-End Developer adalah menerjemahkan desain yang
-            dibuat oleh UI/UX Designer menjadi halaman web yang dapat digunakan
-            oleh pengguna melalui browser.
-          </p>
-          <p>
-            Sederhananya, jika sebuah website diibaratkan sebagai sebuah rumah:
-          </p>
-          <ul>
-            <li>
-              Front-End Developer membangun bagian yang terlihat seperti
-              dinding, pintu, jendela, dan dekorasi.
-            </li>
-            <li>
-              Back-End Developer membangun sistem yang bekerja di balik layar
-              seperti listrik, pipa air, dan sistem keamanan.
-            </li>
-          </ul>
-        </section>
+          <li><a class="nav-about" href="#">About</a></li>
+          <li><a class="nav-contact" href="#">Contact</a></li>
+        </ul>
+      </nav>
 
-        <!-- Tugas dan Tanggung Jawab Front-End Developer -->
-        <section>
-          <h2>Tugas dan Tanggung Jawab Front-End Developer</h2>
-          <p>
-            Seorang Front-End Developer memiliki beberapa tugas utama, antara
-            lain:
-          </p>
-          <ol>
-            <li>
-              <strong>Membuat Tampilan Website</strong>
-              <p>
-                Front-End Developer mengubah desain menjadi halaman web yang
-                dapat diakses melalui browser menggunakan HTML, CSS, dan
-                JavaScript.
-              </p>
-            </li>
+      <main>
+        <article>
+          <!-- judul -->
+          <section>
+            <h1>
+              Apa Itu Front-End Developer? Profesi yang Membangun Tampilan
+              Website Modern
+            </h1>
+            <div class="card-kategori">
+              <div class="subcard-kategori">
+                <p>
+                  Kategori: <span><i>Web Development</i></span>
+                </p>
+                <p>Waktu Baca:<time datetime="PT7M"> 5–7 Menit</time></p>
+              </div>
+              <address>
+                Ditulis oleh
+                <a href="www.instagram.com/ridwankurniawan">Ridwan Kurniawan</a>
+              </address>
+            </div>
+          </section>
+          <div class="card-artikel">
+            <!-- Pendahuluan -->
+            <div class="isi-artikel">
+              <section>
+                <h2>Pendahuluan</h2>
+                <p>
+                  Ketika membuka sebuah website, pengguna akan melihat berbagai
+                  elemen seperti tombol, menu navigasi, formulir, gambar, dan
+                  animasi. Semua elemen yang terlihat dan dapat berinteraksi
+                  langsung dengan pengguna merupakan hasil kerja seorang
+                  Front-End Developer.
+                </p>
+                <p>
+                  Seiring dengan berkembangnya teknologi digital, kebutuhan akan
+                  Front-End Developer semakin meningkat. Hampir setiap
+                  perusahaan yang memiliki website atau aplikasi web membutuhkan
+                  seseorang yang mampu menciptakan tampilan yang menarik,
+                  responsif, dan mudah digunakan.
+                </p>
+              </section>
 
-            <li>
-              <strong>Membuat Website Responsif</strong>
-              <p>
-                Website harus dapat menyesuaikan tampilannya pada berbagai
-                ukuran layar, mulai dari smartphone, tablet, hingga desktop.
-              </p>
-            </li>
+              <!-- Apa Itu Front-End Developer? -->
+              <section>
+                <h2>Apa Itu Front-End Developer?</h2>
+                <p>
+                  Front-End Developer adalah seorang pengembang perangkat lunak
+                  yang bertanggung jawab untuk membangun bagian antarmuka (user
+                  interface) sebuah website atau aplikasi web yang berinteraksi
+                  langsung dengan pengguna.
+                </p>
+                <p>
+                  Tugas utama Front-End Developer adalah menerjemahkan desain
+                  yang dibuat oleh UI/UX Designer menjadi halaman web yang dapat
+                  digunakan oleh pengguna melalui browser.
+                </p>
+                <p>
+                  Sederhananya, jika sebuah website diibaratkan sebagai sebuah
+                  rumah:
+                </p>
+                <ul>
+                  <li>
+                    Front-End Developer membangun bagian yang terlihat seperti
+                    dinding, pintu, jendela, dan dekorasi.
+                  </li>
+                  <li>
+                    Back-End Developer membangun sistem yang bekerja di balik
+                    layar seperti listrik, pipa air, dan sistem keamanan.
+                  </li>
+                </ul>
+              </section>
 
-            <li>
-              <strong>Menghubungkan API</strong>
-              <p>
-                Data yang ditampilkan pada website biasanya berasal dari server.
-                Front-End Developer bertugas mengambil dan menampilkan data
-                tersebut menggunakan API.
-              </p>
+              <!-- Tugas dan Tanggung Jawab Front-End Developer -->
+              <section>
+                <h2>Tugas dan Tanggung Jawab Front-End Developer</h2>
+                <p>
+                  Seorang Front-End Developer memiliki beberapa tugas utama,
+                  antara lain:
+                </p>
+                <ol>
+                  <li>
+                    <strong>Membuat Tampilan Website</strong>
+                    <p>
+                      Front-End Developer mengubah desain menjadi halaman web
+                      yang dapat diakses melalui browser menggunakan HTML, CSS,
+                      dan JavaScript.
+                    </p>
+                  </li>
 
-              <p>Contohnya:</p>
+                  <li>
+                    <strong>Membuat Website Responsif</strong>
+                    <p>
+                      Website harus dapat menyesuaikan tampilannya pada berbagai
+                      ukuran layar, mulai dari smartphone, tablet, hingga
+                      desktop.
+                    </p>
+                  </li>
 
-              <ul>
-                <li>Menampilkan daftar produk pada toko online.</li>
-                <li>Menampilkan artikel pada website berita.</li>
-                <li>Menampilkan data cuaca dari layanan pihak ketiga.</li>
-              </ul>
-            </li>
-          </ol>
-        </section>
+                  <li>
+                    <strong>Menghubungkan API</strong>
+                    <p>
+                      Data yang ditampilkan pada website biasanya berasal dari
+                      server. Front-End Developer bertugas mengambil dan
+                      menampilkan data tersebut menggunakan API.
+                    </p>
 
-        <!-- Teknologi yang Harus Dipelajari -->
-        <section>
-          <h2>Teknologi yang Harus Dipelajari</h2>
-          <ol>
-            <li>
-              <strong>HTML</strong>
-              <p>
-                HTML (HyperText Markup Language) digunakan untuk membuat
-                struktur halaman web.
-              </p>
-              <p>Contoh penggunaan:</p>
-              <p>
-                <code>
-                  &lt;h2&gt;Hello World&lt;/h2&gt;<br />
-                  &lt;p&gt;Belajar Front-End Development&lt;/p&gt;
-                </code>
-              </p>
+                    <p>Contohnya:</p>
+
+                    <ul>
+                      <li>Menampilkan daftar produk pada toko online.</li>
+                      <li>Menampilkan artikel pada website berita.</li>
+                      <li>Menampilkan data cuaca dari layanan pihak ketiga.</li>
+                    </ul>
+                  </li>
+                </ol>
+              </section>
+
+              <!-- Teknologi yang Harus Dipelajari -->
+              <section>
+                <h2>Teknologi yang Harus Dipelajari</h2>
+                <ol class="section-4">
+                  <li>
+                    <strong>HTML</strong>
+                    <p>
+                      HTML (HyperText Markup Language) digunakan untuk membuat
+                      struktur halaman web.
+                    </p>
+                    <p>Contoh penggunaan:</p>
+                    <p class="card-code">
+                      <code>
+                        &lt;h2&gt;Hello World&lt;/h2&gt;<br />
+                        &lt;p&gt;Belajar Front-End Development&lt;/p&gt;
+                      </code>
+                    </p>
+                  </li>
+
+                  <li>
+                    <strong>CSS</strong>
+
+                    <p>
+                      CSS (Cascading Style Sheets) digunakan untuk mengatur
+                      tampilan halaman web seperti warna, ukuran, posisi, dan
+                      animasi.
+                    </p>
+                    <p>Contoh:</p>
+                    <p class="card-code">
+                      <code> h2 { color: blue; } </code>
+                    </p>
+                  </li>
+
+                  <li>
+                    <strong>JavaScript</strong>
+
+                    <p>
+                      JavaScript digunakan untuk membuat website menjadi
+                      interaktif.
+                    </p>
+                    <p>Contoh:</p>
+                    <p class="card-code">
+                      <code>
+                        button.addEventListener("click", () => { alert("Halo!");
+                        });
+                      </code>
+                    </p>
+                  </li>
+                </ol>
+              </section>
+            </div>
+            <div class="card-image">
               <figure>
                 <img src="image/html.png" alt="html logo" width="200" />
               </figure>
-            </li>
-
-            <li>
-              <strong>CSS</strong>
-
-              <p>
-                CSS (Cascading Style Sheets) digunakan untuk mengatur tampilan
-                halaman web seperti warna, ukuran, posisi, dan animasi.
-              </p>
-              <p>Contoh:</p>
-              <pre>
-                <code> 
-                h2 { 
-                color: blue; 
-                } 
-                </code>
-              </pre>
               <figure>
                 <img src="image/css.png" alt="css logo" width="200" />
               </figure>
-            </li>
-
-            <li>
-              <strong>JavaScript</strong>
-
-              <p>
-                JavaScript digunakan untuk membuat website menjadi interaktif.
-              </p>
-              <p>Contoh:</p>
-              <code>
-                button.addEventListener("click", () => { alert("Halo!"); });
-              </code>
               <figure>
                 <img src="image/js.png" alt="js logo" width="200" />
               </figure>
-            </li>
-          </ol>
-        </section>
-      </article>
-    </main>
+            </div>
+          </div>
+        </article>
+      </main>
 
-    <footer>
-      <p>Terimakasih Telah Membaca Artikel Ini</p>
-      <ul>
-        <li>
-          <a
-            href="https://wa.me/6281224234095?text=Terimakasih%20Telah%20Membaca%20Artikel%20Ini"
-            >WhatsApp</a
-          >
-        </li>
-        <li>
-          <a href="https://www.instagram.com/ridwankurniawnnn">Instagram</a>
-        </li>
-        <li>
-          <a href="https://www.facebook.com/ridwan.kurniawan.866022/"
-            >Facebook</a
-          >
-        </li>
-      </ul>
-    </footer>
+      <footer>
+        <ul class="card-footer">
+          <li>
+            <a
+              href="https://wa.me/6281224234095?text=Terimakasih%20Telah%20Membaca%20Artikel%20Ini"
+            >
+              <i class="fa-brands fa-whatsapp"></i>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/ridwankurniawnnn">
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.facebook.com/ridwan.kurniawan.866022/">
+              <i class="fa-brands fa-facebook"></i>
+            </a>
+          </li>
+        </ul>
+
+        <p>Copyright &copy; 2024 Bootcamper | Supported by FontAwesome</p>
+      </footer>
+    </div>
   </body>
 </html>

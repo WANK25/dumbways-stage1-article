@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Variabel warna */
+:root {
+  --primary-color: #2a3b4b;
+  --secondary-color: #f5f5f5;
+  --text-color: #222;
+  --background-color: #ddd;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 1px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text-color);
+  background-color: var(--secondary-color);
+  padding-block: 1rem;
+  padding-inline: 5px;
+}
+
+header {
+  color: var(--secondary-color);
+  background-color: var(--primary-color);
+  border-radius: 10px;
+
+  text-align: start;
+  font-size: 2rem;
+  font-weight: bold;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  text-transform: uppercase;
+  padding-inline: 10px;
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: start;
+  font-size: 1rem;
+  font-weight: normal;
+  background-color: var(--background-color);
+  padding-inline: 10px;
+  padding-block: 1rem;
+}
+
+nav ul a {
+  font-weight: normal;
+  color: var(--text-color);
+}
+
+main {
+  background-color: var(--secondary-color);
+  padding: 10px;
+}
+
+.container {
+  background-color: var(--primary-color);
+  padding: 5px;
+  border-radius: 10px;
+}
+
+.nav-about {
+  border-inline: 1px solid black;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+.nav-home {
+  padding-right: 5px;
+}
+.nav-contact {
+  padding-left: 5px;
+}
+
+.card-kategori {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: normal;
+  color: #898888;
+  font-size: 12px;
+}
+
+.subcard-kategori {
+  display: flex;
+  flex-direction: column;
+}
+
+address a {
+  text-decoration: none;
+  font-size: 12px;
+  color: #898888;
+}
+
+article {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.isi-artikel {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 900px;
+}
+
+.isi-artikel section {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+ul,
+ol {
+  margin-left: 20px;
+}
+
+.card-artikel {
+  display: flex;
+  gap: 10px;
+}
+
+.card-image {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.section-4 {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.card-code {
+  background-color: var(--background-color);
+  padding: 10px;
+  border-radius: 10px;
+}
+
+footer {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--background-color);
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.card-footer {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  font-size: 50px;
+  color: var(--primary-color);
+}
+
+.card-footer a {
+  color: var(--primary-color);
+}
